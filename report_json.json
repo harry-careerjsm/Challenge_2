@@ -1,0 +1,26 @@
+{
+  "total_revenue": 486301.23,
+  "top_products": [
+    { "name": "Laptop",    "total_sold": 421 },
+    { "name": "Keyboard",  "total_sold": 389 },
+    { "name": "Monitor",   "total_sold": 312 }
+  ],
+  "pending_count": 62,
+  "top_accounts_by_transaction_type": {
+    "purchase": [
+      { "account_number": "ACC-10042", "total_spent": 71204.33 },
+      { "account_number": "ACC-20441", "total_spent": 59873.12 },
+      { "account_number": "ACC-20387", "total_spent": 54229.98 }
+    ],
+    "refund": [
+      { "account_number": "ACC-10078", "total_spent": 9341.22 },
+      { "account_number": "ACC-10031", "total_spent": 7812.44 },
+      { "account_number": "ACC-20893", "total_spent": 6104.77 }
+    ],
+    "exchange": [
+      { "account_number": "ACC-21004", "total_spent": 18443.82 },
+      { "account_number": "ACC-10042", "total_spent": 15887.19 },
+      { "account_number": "ACC-20672", "total_spent": 12334.56 }
+    ]
+  }
+}
